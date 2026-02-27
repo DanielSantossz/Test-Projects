@@ -1,0 +1,14 @@
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/bin/Debug/net10.0/ProjetoPOO
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/bin/Debug/net10.0/ProjetoPOO.deps.json
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/bin/Debug/net10.0/ProjetoPOO.runtimeconfig.json
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/bin/Debug/net10.0/ProjetoPOO.dll
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/bin/Debug/net10.0/ProjetoPOO.pdb
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.AssemblyInfoInputs.cache
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.AssemblyInfo.cs
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.csproj.CoreCompileInputs.cache
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.dll
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/refint/ProjetoPOO.dll
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.pdb
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ProjetoPOO.genruntimeconfig.cache
+/Users/rebecaalvesmariette/Documents/ProjetosCsharp/CursoPOO/ProjetoPOO/obj/Debug/net10.0/ref/ProjetoPOO.dll
